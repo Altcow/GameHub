@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19T15:00:00+08:00",
+  "updated": "2026-11-23T12:00:00+08:00",
   "categories": [
     {
       "id": "product",
@@ -64,11 +64,31 @@
       "versionUrl": "",
       "version": "",
       "status": "live",
-      "links": [{ "label": "訪客版", "url": "https://altcow.github.io/Shochu/", "kind": "public" },
-        { "label": "後台版", "url": "https://altcow.github.io/Shochu/admin/", "kind": "admin" }],
-      "summary": "居酒屋店面介紹;訪客版給客人看,後台版給老闆用(需密碼)。",
+      "links": [
+        {
+          "label": "客人版(中文)",
+          "url": "https://altcow.github.io/Shochu/",
+          "kind": "public"
+        },
+        {
+          "label": "客人版(English)",
+          "url": "https://altcow.github.io/Shochu/?lang=en",
+          "kind": "public"
+        },
+        {
+          "label": "點餐(範例 8 號桌)",
+          "url": "https://altcow.github.io/Shochu/order/?t=8",
+          "kind": "other"
+        },
+        {
+          "label": "員工後台",
+          "url": "https://altcow.github.io/Shochu/admin/",
+          "kind": "admin"
+        }
+      ],
+      "summary": "居酒屋店面介紹與點餐:客人版有中英文,號碼牌 QR 掃了直接點餐(網址最後的 t= 換成 1~99 號碼),員工後台需密碼。",
       "cover": "",
-      "updatedAt": "2026-11-19T15:00:00+08:00",
+      "updatedAt": "2026-11-23T12:00:00+08:00",
       "changelog": []
     },
     {
