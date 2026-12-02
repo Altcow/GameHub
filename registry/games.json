@@ -139,19 +139,6 @@
       "changelog": []
     },
     {
-      "id": "chaosbrawl",
-      "name": "小朋友齊打交",
-      "category": "brawl2d",
-      "url": "https://altcow.github.io/ChaosBrawl/",
-      "versionUrl": "",
-      "version": "",
-      "status": "live",
-      "summary": "LF2 風格 8 人連線亂鬥。",
-      "cover": "",
-      "updatedAt": "2026-11-14T13:00:00+08:00",
-      "changelog": []
-    },
-    {
       "id": "magesandbox",
       "name": "MageSandbox 大亂鬥",
       "category": "brawl3d",
